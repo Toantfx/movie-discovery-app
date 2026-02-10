@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Discovery App</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-film"></i>
+                <h1>Movie Discovery</h1>
+            </div>
+            <div class="theme-switch-wrapper">
+                <label class="theme-switch" for="theme-checkbox">
+                    <input type="checkbox" id="theme-checkbox">
+                    <div class="slider round"></div>
+                </label>
+                <span id="theme-text">Dark Mode</span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-wrapper">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="search-container">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="search-input" placeholder="Tìm kiếm phim...">
+                    </div>
+                </div>
+		
+		<div class="simple-assignment-link">
+    		<h3><i class="fas fa-link"></i> Bài tập liên quan</h3>
+    			<a href="https://classroom.google.com/c/NzkyNzg4MTU4NDAz/a/ODI1NDAwNTk2NjU0/details" 
+      			 target="_blank" 
+       			class="simple-link">
+        	<i class="fas fa-external-link-alt"></i>
+        	Bài tập 30
+    		</a>
+		</div>
+                <div class="filters">
+                    <h3><i class="fas fa-filter"></i> Lọc theo thể loại</h3>
+                    <div id="genre-filters" class="filter-options">
+                        <!-- Các checkbox sẽ được tạo bằng JS -->
+                    </div>
+                </div>
+
+                <div class="stats">
+                    <h3><i class="fas fa-chart-bar"></i> Thống kê</h3>
+                    <p>Tổng số phim: <span id="total-movies">0</span></p>
+                    <p>Đang hiển thị: <span id="showing-movies">0</span></p>
+                </div>
+            </aside>
+
+            <!-- Main Content Area -->
+            <main class="main-content">
+                <div class="movies-header">
+                    <h2>Danh sách phim</h2>
+                    <div class="sort-options">
+                        <button id="sort-year" class="sort-btn">
+                            <i class="fas fa-sort-numeric-down"></i> Sắp xếp theo năm
+                        </button>
+                    </div>
+                </div>
+                
+                <div id="movies-container" class="movies-grid">
+                    <!-- Các thẻ phim sẽ được tạo bằng JS -->
+                </div>
+
+                <div id="no-results" class="no-results hidden">
+                    <i class="fas fa-film fa-3x"></i>
+                    <h3>Không tìm thấy phim nào</h3>
+                    <p>Hãy thử tìm kiếm với từ khóa khác hoặc chọn thể loại khác</p>
+                </div>
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Movie Discovery App &copy; 2026 | Bài thi Lập trình Web</p>
+        </footer>
+
+        <!-- Modal chi tiết phim -->
+        <div id="movie-modal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div class="modal-body" id="modal-body">
+                    <!-- Nội dung modal sẽ được điền bằng JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
